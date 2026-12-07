@@ -7,7 +7,7 @@ first_name: Leo
 middle_name:
 last_name: Huang
 email: leo.huang4977@gmail.com
-keywords: behavioral scientist, behavioral science, decision science, quantitative UX research, UX research, product research, research scientist, human-AI interaction, HCI, experimentation, A/B testing, causal inference, randomized controlled trials, customer journey, lifecycle, decisioning, journey mapping, service design, AI enablement, workflow design, people analytics, games user research, survey design, psychometrics, segmentation, telemetry analysis, predictive modeling, social psychology # add your own keywords or leave empty
+keywords: behavioral scientist, behavioral science, decision science, quantitative UX research, UX research, product research, research scientist, human-AI interaction, HCI, experimentation, A/B testing, causal inference, randomized controlled trials, customer journey, lifecycle, decisioning, journey mapping, service design, AI enablement, workflow design, people analytics, games user research, survey design, psychometrics, segmentation, telemetry analysis, predictive modeling, psychology # add your own keywords or leave empty
 icon: 🧠 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 description: >- # the ">" symbol means to ignore newlines until "footer_text:"
   Leo Huang is a behavioral scientist. He studies how people make decisions,
